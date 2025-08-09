@@ -1,0 +1,19 @@
+.a {
+    display: flex;
+    justify-content:space-evenly;
+    text-align: center;
+    
+}
+
+
+.b {
+    text-align: center;
+    margin-top: 90px;
+}
+
+
+.card-header {
+   
+   background-color: gray;
+    border: 1px solid rgb(245, 231, 231);
+} 
